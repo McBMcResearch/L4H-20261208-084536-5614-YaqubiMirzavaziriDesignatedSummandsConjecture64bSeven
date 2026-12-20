@@ -369,7 +369,7 @@ theorem Akps7_mul_fk : Akps 7 * (fk 1 * fk 2 * fk 3) ^ 7 = (fk 6) ^ 7 := by
 -- ========== Part 2 ==========
 
 
-/-- Cancellation for multiplication by a power series with constant coefficient `1`. -/
+/-- Cancellation for multiplication by a power series with degree-0 coefficient `1`. -/
 lemma mul_right_cancel_of_coeff_zero_eq_one {u a b : PowerSeries ℤ}
     (hu : u.coeff 0 = 1) (h : a * u = b * u) : a = b := by
   ext d
